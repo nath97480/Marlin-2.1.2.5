@@ -64,6 +64,9 @@
 #define Z_DIAG_PIN                          PC0   // Z-STOP
 #define E0_DIAG_PIN                         PC2   // E0DET
 #define E1_DIAG_PIN                         PA0   // E1DET
+#ifndef Z_MAX_PIN
+  #define Z_MAX_PIN PC15   // example: if you wire MAXSTOP to E0-STOP signal
+#endif
 
 //
 // Limit Switches
