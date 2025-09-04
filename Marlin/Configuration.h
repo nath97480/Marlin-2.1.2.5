@@ -1073,7 +1073,8 @@
 //enable software endstops
 #define MIN_SOFTWARE_ENDSTOP_Z
 #define MAX_SOFTWARE_ENDSTOP_Z
-
+#define MIN_SOFTWARE_ENDSTOP_Y
+#define MAX_SOFTWARE_ENDSTOP_Y
 //home to the current position
 //#define NO_MOTION_BEFORE_HOMING false
 
@@ -1084,7 +1085,7 @@
 //#define USE_VMIN_PLUG
 //#define USE_WMIN_PLUG
 //#define USE_XMAX_PLUG
-//#define USE_YMAX_PLUG
+#define USE_YMAX_PLUG
 #define USE_ZMAX_PLUG
 //#define USE_IMAX_PLUG
 //#define USE_JMAX_PLUG
